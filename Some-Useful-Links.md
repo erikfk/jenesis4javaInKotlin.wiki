@@ -6,3 +6,6 @@
 
 # Related to jenesis 4 Java
 [Jenesis 4 Java Code Generator](http://jenesis4java.sourceforge.net/)
+
+# Related to Java
+[Java Language and Virtual Machine Specifications](https://docs.oracle.com/javase/specs/)
