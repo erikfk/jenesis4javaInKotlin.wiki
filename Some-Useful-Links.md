@@ -9,3 +9,5 @@
 
 # Related to Java
 [Java Language and Virtual Machine Specifications](https://docs.oracle.com/javase/specs/)
+
+[Java Generics FAQs](http://www.angelikalanger.com/GenericsFAQ)
